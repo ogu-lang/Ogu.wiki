@@ -9,10 +9,9 @@ First Sample:
  	do_something
     }
 
-
-   doc "annotations tests"
-   implements (Interface)
-   version 1.0
-   def MyClass : class () ~ Interface = {
-       ...	
-   }
+    doc "annotations tests"
+    implements (Interface)
+    version 1.0
+    def MyClass : class () ~ Interface = {
+        ...	
+     }
